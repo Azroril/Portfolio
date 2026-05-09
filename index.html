@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanjeev Khatri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700;800&family=Orbitron:wght@700;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="portfolio-css.css">
+</head>
+
+<body>
+
+  <!-- Custom cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- Three.js BG -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ── BOOT ── -->
+  <div id="boot">
+    <div id="rings">
+      <div class="ring"></div>
+      <div class="ring"></div>
+      <div class="ring"></div>
+    </div>
+    <div id="sk-logo-wrap">
+      <div id="sk-hex">
+        <svg class="hex-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="3" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <!-- Outer hex -->
+          <polygon points="100,4 188,52 188,148 100,196 12,148 12,52" stroke="#00ff88" stroke-width="1.5" fill="none"
+            filter="url(#glow)" opacity=".8" />
+          <!-- Mid hex rotated -->
+          <polygon points="100,18 174,62 174,138 100,182 26,138 26,62" stroke="#00cc66" stroke-width=".5" fill="none"
+            opacity=".3" />
+          <!-- Corner dots -->
+          <circle cx="100" cy="4" r="3" fill="#00ff88" opacity=".9" />
+          <circle cx="188" cy="52" r="3" fill="#00ff88" opacity=".9" />
+          <circle cx="188" cy="148" r="3" fill="#00ff88" opacity=".9" />
+          <circle cx="100" cy="196" r="3" fill="#00ff88" opacity=".9" />
+          <circle cx="12" cy="148" r="3" fill="#00ff88" opacity=".9" />
+          <circle cx="12" cy="52" r="3" fill="#00ff88" opacity=".9" />
+          <!-- Tick marks -->
+          <line x1="100" y1="4" x2="100" y2="18" stroke="#00ff88" stroke-width="1" opacity=".4" />
+          <line x1="188" y1="52" x2="174" y2="62" stroke="#00ff88" stroke-width="1" opacity=".4" />
+          <line x1="188" y1="148" x2="174" y2="138" stroke="#00ff88" stroke-width="1" opacity=".4" />
+          <line x1="100" y1="196" x2="100" y2="182" stroke="#00ff88" stroke-width="1" opacity=".4" />
+          <line x1="12" y1="148" x2="26" y2="138" stroke="#00ff88" stroke-width="1" opacity=".4" />
+          <line x1="12" y1="52" x2="26" y2="62" stroke="#00ff88" stroke-width="1" opacity=".4" />
+        </svg>
+      </div>
+      <div id="sk-text">SK</div>
+    </div>
+
+    <div id="boot-name">Sanjeev Khatri</div>
+    <div id="boot-role">BSc.IT &nbsp;·&nbsp; Developer &nbsp;·&nbsp; Security Enthusiast</div>
+
+    <div id="boot-bar-wrap">
+      <div id="boot-bar-fill"></div>
+    </div>
+    <div id="boot-log"></div>
+  </div>
+
+  <!-- ── TERMINAL ── -->
+  <div id="terminal-wrapper">
+    <div id="terminal-3d">
+      <div id="terminal">
+
+        <div id="titlebar">
+          <div class="tb-dots">
+            <div class="tb-dot red"></div>
+            <div class="tb-dot yellow"></div>
+            <div class="tb-dot green"></div>
+          </div>
+          <div id="tb-logo">
+            <span id="tb-sk">SK</span>
+            <div class="tb-divider"></div>
+            <span id="tb-path">~/</span>
+          </div>
+          <div id="tb-right">
+            <span><span class="live-dot"></span>LIVE</span>
+            <span id="tb-time"></span>
+          </div>
+        </div>
+
+        <div id="output"></div>
+        <div id="ac-box"></div>
+        <div id="nano-editor" style="display:none; flex-direction:column; flex:1;">
+          <div id="nano-bar" style="background:#00ff88; color:#000; padding:4px 12px; font-size:11px;">
+            NanoEdit — <span id="nano-filename"></span>
+          </div>
+          <textarea id="nano-area"
+            style="flex:1; background:#020806; color:#c8ffdc; font-family:inherit; font-size:13px; padding:12px; border:none; outline:none; resize:none;"></textarea>
+          <div style="background:#003311; color:#00ff88; padding:4px 12px; font-size:11px;">
+            ^X Exit ^S Save
+          </div>
+        </div>
+
+        <div id="input-row">
+          <span id="prompt">sk@portfolio:~$ </span>
+          <input id="cmd-input" type="text" autocomplete="off" autocorrect="off" spellcheck="false"
+            placeholder="type 'help'…">
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js-script.js"></script>
+</body>
+
+</html>
