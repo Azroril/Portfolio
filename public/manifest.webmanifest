@@ -1,0 +1,16 @@
+{
+  "name": "Azroril · Sanjeev Khatri",
+  "short_name": "Azroril",
+  "description": "Portfolio of Sanjeev Khatri — web design, Python, systems administration, networking, and cybersecurity.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060918",
+  "theme_color": "#060918",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}
