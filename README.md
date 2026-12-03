@@ -1,4 +1,4 @@
-# Azroril — Sanjeev Khatri Portfolio
+# Azroril - Sanjeev Khatri Portfolio
 
 Interactive personal portfolio for **Sanjeev Khatri (`Azroril`)**, a B.Sc. IT (Core) student at Lord Buddha Education Foundation (LBEF) focused on web development, Python programming, Windows Server & Linux administration, networking, and cybersecurity.
 
