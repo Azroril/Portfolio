@@ -1,38 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- PLACEHOLDER_DOMAIN: Replace https://azroril.pages.dev with your custom domain when configured -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://azroril.pages.dev/</loc>
+    <loc>https://www.sanjeev-khatri.com.np/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://azroril.pages.dev/blog</loc>
+    <loc>https://www.sanjeev-khatri.com.np/blog</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://azroril.pages.dev/blog/wireshark-tcp-handshake-and-anomaly-inspection</loc>
+    <loc>https://www.sanjeev-khatri.com.np/blog/wireshark-tcp-handshake-and-anomaly-inspection</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://azroril.pages.dev/blog/multi-branch-ipv4-subnetting-and-static-routing</loc>
+    <loc>https://www.sanjeev-khatri.com.np/blog/multi-branch-ipv4-subnetting-and-static-routing</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://azroril.pages.dev/blog/active-directory-dns-and-rodc-lab-architecture</loc>
+    <loc>https://www.sanjeev-khatri.com.np/blog/active-directory-dns-and-rodc-lab-architecture</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://azroril.pages.dev/blog/linux-apache-ftp-and-firewall-hardening-checklist</loc>
+    <loc>https://www.sanjeev-khatri.com.np/blog/linux-apache-ftp-and-firewall-hardening-checklist</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://azroril.pages.dev/blog/digital-forensics-evidence-triage-with-autopsy</loc>
+    <loc>https://www.sanjeev-khatri.com.np/blog/digital-forensics-evidence-triage-with-autopsy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
