@@ -143,7 +143,7 @@
           'about.txt': {
             type: 'file', content: `
 ╔══════════════════════════════════════════════════╗
-║            ABOUT — SANJEEV KHATRI                ║
+║            ABOUT - SANJEEV KHATRI                ║
 ╚══════════════════════════════════════════════════╝
 
   Name       : Sanjeev Khatri
@@ -161,7 +161,7 @@
   participating in CTF challenges, and shipping
   projects that push my limits.
 
-  When I'm not coding — I'm reading tech blogs,
+  When I'm not coding - I'm reading tech blogs,
   helping peers debug, or thinking about the next
   build.
 
@@ -205,7 +205,7 @@
 
   ✓  Problem Solving & Critical Thinking
   ✓  Team Collaboration & Communication
-  ✓  Quick Learner — adapts fast to new tech
+  ✓  Quick Learner - adapts fast to new tech
   ✓  Time Management & Self-discipline
   ✓  Attention to Detail
   ✓  Technical Writing & Documentation
@@ -337,7 +337,7 @@
   is exactly what separates great devs from the rest.
 
   "The best error message is the one that never
-   shows up." — Thomas Fuchs
+   shows up." - Thomas Fuchs
 
   Email me with subject: "I found the egg "
   kcsanjeev2998@gmail.com

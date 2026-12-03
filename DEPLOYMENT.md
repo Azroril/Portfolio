@@ -1,3 +1,4 @@
+
 # Deployment Guide (GitHub + Cloudflare Pages)
 
 This guide covers publishing the portfolio to GitHub and deploying it as a static site on **Cloudflare Pages** with custom domain HTTPS and security headers.
